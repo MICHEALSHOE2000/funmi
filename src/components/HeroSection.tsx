@@ -23,9 +23,9 @@ const HeroSection = () => {
             </h1>
             <div className="w-20 h-1 gradient-gold mb-6" />
             <p className="text-cream/80 font-body text-lg leading-relaxed max-w-lg mb-8">
-              MD/CEO of Light Way Homes and Investment Limited. Over 15 years of 
-              industry experience transforming real estate operations and bridging 
-              Nigeria's housing deficit.
+              MD/CEO of Light Way Homes and Investment Limited. Over 15 years of
+              industry experience transforming real estate operations and
+              bridging Nigeria's housing deficit.
             </p>
             <div className="flex gap-4">
               <a
@@ -47,14 +47,14 @@ const HeroSection = () => {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="hidden lg:block"
+            className="w-full"
           >
-            <div className="relative">
-              <div className="absolute -inset-4 border-2 border-gold/30 rounded-lg" />
+            <div className="relative max-w-2xl mx-auto lg:max-w-none">
+              <div className="absolute -inset-4 border-2 border-gold/30 rounded-lg hidden md:block" />
               <img
                 src={heroImage}
                 alt="Funmilola - Real Estate Professional"
-                className="w-full h-[600px] object-cover object-top rounded-lg"
+                className="w-full h-[400px] md:h-[500px] lg:h-[600px] object-cover object-top rounded-lg shadow-2xl"
               />
               <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-navy/80 to-transparent rounded-b-lg" />
             </div>
